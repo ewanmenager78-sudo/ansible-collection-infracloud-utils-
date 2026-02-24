@@ -1,0 +1,18 @@
+# --- Archives & Build ---
+*.tar.gz
+*.retry
+
+# --- Fichiers Python ---
+*.pyc
+__pycache__/
+
+# --- Système ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# --- Ansible & Sécurité ---
+ansible.log
+*.vault
+*.secret
