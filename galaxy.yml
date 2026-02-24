@@ -3,9 +3,9 @@ name: utils
 version: 1.0.0
 readme: README.md
 authors:
-  - Ewan <ewan.menager78@gmail.com>
+  - "Ewan <ewan.menager78@gmail.com>"
 
-description: Collection utilitaire InfraCloud : maintenance et monitoring.
+description: "Collection utilitaire InfraCloud : maintenance et monitoring."
 license:
   - GPL-3.0-or-later
 
@@ -15,5 +15,4 @@ tags:
 
 dependencies: {}
 
-# L'URL doit être exacte et sans variable
 repository: https://github.com/ewanmenager78-sudo/ansible-collection-infracloud-utils-
